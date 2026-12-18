@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>وصّلها — انقل ملفاتك من موبايل لموبايل</title>
+<script>window.APP_NAME = 'وصّلها';</script>
 <style>
 *{box-sizing:border-box}
 body{margin:0;background:radial-gradient(120% 70% at 50% 0%,#182155 0%,#0b1026 55%,#070a18 100%);
@@ -32,7 +33,7 @@ ol{padding-inline-start:20px;color:#c9cfe8;font-size:14px;line-height:2}
 <body>
 <div class="wrap">
   <div class="logo">⇄</div>
-  <h1>وصّلها</h1>
+  <h1 id="appName">وصّلها</h1>
   <p class="tag">انقل ملفاتك من موبايل لموبايل<br>من غير نت ولا كابل — بسرعة وبتقدم لكل ملف</p>
 
   <a class="dl" href="Wassalha.apk" download>نزّل التطبيق</a>
@@ -64,5 +65,6 @@ ol{padding-inline-start:20px;color:#c9cfe8;font-size:14px;line-height:2}
 
   <p class="note">نسخة أولى — لو حصلت أي مشكلة في التثبيت أو النقل، قولّي وأنا أظبطها.<br>من تطوير Dr Mohamed Hamada</p>
 </div>
+<script>(function(){document.title=window.APP_NAME+' — انقل ملفاتك من موبايل لموبايل';var h=document.getElementById('appName');if(h)h.textContent=window.APP_NAME;})();</script>
 </body>
 </html>
